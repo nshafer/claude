@@ -8,7 +8,7 @@
    of the reply on screen.
 3. Reset the turn's tool-call counter, which ste-refresh.py increments.
 
-Canonical copy: the ep01 kit, asd-ste100/hooks/ste-inject.py
+Canonical copy: github.com/nshafer/claude/asd-ste100/hooks/ste-inject.py
 """
 import hashlib
 import json

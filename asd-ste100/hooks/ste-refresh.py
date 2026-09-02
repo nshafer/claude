@@ -15,7 +15,7 @@
 Both jobs inject context. Neither blocks. The turn counter is reset by
 ste-inject.sh on each user prompt.
 
-Canonical copy: the ep01 kit, asd-ste100/hooks/ste-refresh.py
+Canonical copy: github.com/nshafer/claude/asd-ste100/hooks/ste-refresh.py
 """
 import hashlib
 import json

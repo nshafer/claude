@@ -17,7 +17,7 @@ Everything fails open. A parse miss, a broken linter, or a short text lets
 the call through. The deny fires only over the same ceiling the Stop gate
 uses, so the two gates agree on what is bad enough to stop.
 
-Canonical copy: the ep01 kit, asd-ste100/hooks/ste-pregate.py
+Canonical copy: github.com/nshafer/claude/asd-ste100/hooks/ste-pregate.py
 """
 import json
 import os

@@ -23,7 +23,7 @@ second reply on screen.
 The real fix is in the skill: lint the draft before you send it. Then the gate
 stays silent.
 
-Canonical copy: the ep01 kit, asd-ste100/hooks/ste-gate.py
+Canonical copy: github.com/nshafer/claude/asd-ste100/hooks/ste-gate.py
 """
 import hashlib
 import json

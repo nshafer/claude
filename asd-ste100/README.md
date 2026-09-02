@@ -2,10 +2,6 @@
 
 Forked from: https://github.com/woosal1337/blog/tree/main/videos/ep01-the-cure-for-ai-slop
 
-[![skills.sh](https://skills.sh/b/woosal1337/blog)](https://www.skills.sh/woosal1337/blog/asd-ste100)
-
-Listed at [skills.sh/woosal1337/blog/asd-ste100](https://www.skills.sh/woosal1337/blog/asd-ste100).
-
 An agent skill that removes AI slop with a writing system, not a banned-word
 list. Layer 1 rewrites the words into ASD-STE100 Simplified Technical English,
 the controlled language built in the 1980s so an aircraft mechanic could never
@@ -35,21 +31,18 @@ the root, the hooks declared in `hooks/hooks.json`. They self-register on
 install, no settings edit:
 
 ```
-/plugin marketplace add woosal1337/blog
-/plugin install asd-ste100@chele-bi
+/plugin marketplace add nshafer/claude
+/plugin install asd-ste100@nshafer
 ```
 
-**Any agent the [skills CLI](https://skills.sh) supports.** This installs the
-skill files. On Claude Code, `install.py` then arms the hooks and the output
-style through settings:
+**Any agent the skills CLI supports.** This installs the skill files from the
+repo. On Claude Code, `install.py` then arms the hooks and the output style
+through settings:
 
 ```
-bunx skills add woosal1337/blog
+bunx skills add nshafer/claude
 python3 ~/.claude/skills/asd-ste100/install.py
 ```
-
-The registry page for that command is the listing above. It reads this repo
-directly, so the page and the folder never drift apart.
 
 **No tooling at all.** Paste `SKILL.md` into the system prompt. The skill
 works without the linter. The linter closes the loop.
@@ -122,6 +115,7 @@ specification is free from [asd-ste100.org](https://asd-ste100.org).
 ## Provenance
 
 Built for the episode "The cure for AI slop is a 1986 aircraft manual". This
-folder lives in the blog repo at `videos/ep01-the-cure-for-ai-slop/asd-ste100/`
-and is the canonical source. The skills CLI installs it straight from there —
-no mirror, no second repo.
+fork lives at
+[github.com/nshafer/claude/asd-ste100](https://github.com/nshafer/claude/tree/main/asd-ste100)
+and is the source the install commands above read. Upstream is the blog repo at
+`videos/ep01-the-cure-for-ai-slop/asd-ste100/`.
