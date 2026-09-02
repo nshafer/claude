@@ -1,0 +1,14 @@
+{
+	"name": "nshafer",
+	"owner": {
+		"name": "Nathan Shafer",
+		"email": "nate+anthropic@normal.tech"
+	},
+	"plugins": [
+		{
+			"name": "asd-ste100",
+			"source": "./asd-ste100",
+			"description": "ASD-STE100 words plus the ADHD reply shape, with a linter and four self-registering hooks. Removes AI slop with a writing system, not a banned-word list."
+		}
+	]
+}
