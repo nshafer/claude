@@ -167,3 +167,8 @@ fork lives at
 [github.com/nshafer/claude/asd-ste100](https://github.com/nshafer/claude/tree/main/asd-ste100)
 and is the source the install commands above read. Upstream is the blog repo at
 `videos/ep01-the-cure-for-ai-slop/asd-ste100/`.
+
+To merge new upstream changes, run `scripts/update-asd-ste100.sh` from the
+repository root. It splits the upstream folder onto the `upstream-asd-ste100`
+branch and merges that branch into `asd-ste100/`. The merge stops before the
+commit. Use `--no-merge` to see the new upstream commits only.
