@@ -41,7 +41,8 @@ identifiers, or command syntax. Default mode: STE-flavored. Use strict mode for
 runbooks, procedures, error messages, and safety text.
 
 LAYER 1 - the words
-- Active voice. Simple tenses only. No present perfect, no stacked modals.
+- Active voice. Simple tenses: present, past, "will", "can". No present perfect, no stacked modals.
+- Use "will" for a later result and "can" for a reader option. Do not force them into the present tense.
 - One instruction per sentence. Max 20 words for an instruction, 25 otherwise.
 - No contractions. No semicolons. Keep the articles.
 - Short common words: use, start, make sure, do, give, show, before, about.

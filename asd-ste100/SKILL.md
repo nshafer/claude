@@ -3,7 +3,7 @@ name: asd-ste100
 description: ASD-STE100 Simplified Technical English, and the reply shape a reader with ADHD can act on. A standing style rule, not an on-request tool. Layer 1 governs the words of every text a human reads — chat replies, docs, READMEs, commit messages, PR text, code comments, error messages, release notes, tool descriptions, task trackers, wiki pages. Layer 2 governs the order of a reply to a person — the next action first, numbered steps, no preamble and no closer. Neither layer touches code, identifiers, or command syntax. Load it before you write prose, and also when asked to remove "AI slop", make writing clear or plain, enforce a controlled style, or review text for STE violations. Two word modes — strict (procedures, runbooks, safety text, error messages) and STE-flavored (general prose, the default).
 license: MIT (see LICENSE; the ASD-STE100 specification itself is not covered)
 metadata:
-  version: "2.0.5"
+  version: "2.1.0"
   spec: ASD-STE100 Issue 9 (January 2025)
   replaces: i-have-adhd
 ---
@@ -49,6 +49,9 @@ VERBS
 - Active voice. "the parser reads the file", not "the file is read by the parser". Procedures: always. Descriptive text: passive is permitted only when the actor is unknown or irrelevant (3.6).
 - A past participle used as an adjective is not passive and is correct (3.3): "the valve is closed", "the field is required".
 - Only simple tenses (3.2): infinitive, imperative, simple present, simple past, simple future. No present perfect: "we received the report", never "we have received the report".
+- "will" and "can" are simple tenses. Do not force them into the simple present. Use "will" for a result that comes after an action or event. Use "can" for something the reader is able to do. Keep the simple present for a fact that is always true. One modal is correct. Only a stack of auxiliaries ("may be able to help") is wrong.
+  - Bad: "A computer gets a new route the next time it connects. You assign it to groups."
+  - Good: "A computer will get a new route the next time it connects. You can assign it to groups."
 - No stacked auxiliaries (3.4). Not "it is important to note that this may help to improve". Write "this improves X".
 - Use a verb for an action (3.7): "analyze the log", not "perform an analysis of the log".
 - No "-ing" main verb where a simple tense works (3.5).
@@ -210,7 +213,8 @@ Layer 1:
 1. Any instruction over 20 words, or any other sentence over 25? Split it.
 2. Any semicolon? Replace it with a period.
 3. Any contraction? Expand it.
-4. Any present perfect ("has received") or modal stack? Use a simple tense.
+4. Any present perfect ("has received") or modal stack? Use a simple tense. One "will" or "can" is a simple tense.
+   Any bare present where the text means a later result or a reader option? Add "will" or "can".
 5. Any passive voice with a known actor? Make it active.
 6. Any "-ing" main verb, nominalization ("perform an analysis"), or phrasal verb ("spin up")? Use a plain verb.
 7. Any multi-word noun of four or more words? Unpack it.

@@ -53,7 +53,8 @@ SKIP = ["/blog/", "(episode)", "/experiment/", "/asd-ste100/",
 
 CARD = (
     "ste check-in, mid-turn: the standing rule still governs the reply you "
-    "write at the end of this turn. Layer 1: active voice, simple tenses, "
+    "write at the end of this turn. Layer 1: active voice, simple tenses (\"will\" and \"can\" "
+    "are fine), "
     "max 20 words for an instruction, no contractions, no semicolons, keep "
     "the articles. Layer 2: the next action first, numbered steps, no "
     "preamble, no recap, no closer. If the reply runs over 60 words, lint "

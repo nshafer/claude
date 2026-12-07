@@ -12,8 +12,10 @@ scripts keep their voice and are exempt.
 
 ## The words
 
-- Write in the active voice, with simple tenses only. No present perfect. No
-  stacked modals.
+- Write in the active voice, with simple tenses: present, past, "will", "can".
+  No present perfect. No stacked modals.
+- Use "will" for a later result and "can" for a reader option. Do not force
+  them into the present tense.
 - One instruction per sentence. Max 20 words for an instruction, 25 for any
   other sentence.
 - No contractions. No semicolons. Keep the articles.

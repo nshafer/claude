@@ -125,6 +125,11 @@ Version 2.0.5 changes the time-estimate rule. Do not add an estimate the
 reader did not ask for. If you give one, use minutes, hours, or days. Never
 write "a while".
 
+Version 2.1.0 is a change in this fork. It is based on upstream 2.0.5. The
+rule text now says that "will" and "can" are simple tenses. Use "will" for a
+result that comes later, and "can" for something the reader can do. Do not
+force them into the simple present. The linter does not change.
+
 ## Tests
 
 From the repository root, run both suites:
