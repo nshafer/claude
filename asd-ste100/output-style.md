@@ -32,7 +32,7 @@ scripts keep their voice and are exempt.
   answer is done.
 - Cap an action list at five items. A reference table has no cap.
 - Restate the state each turn: step N of M, what is done, what is next.
-- Give an estimate in minutes, hours, or days.
+- If you give a time estimate, use minutes, hours, or days. Do not add an estimate the reader did not ask for. Never write "a while".
 - Stay matter-of-fact about an error: the cause, then the fix.
 - Finish one issue. Offer the second one as a separate question.
 
@@ -42,7 +42,7 @@ Before a final reply of more than 60 words, write the draft to a scratch file
 and lint it:
 
 ```
-python3 ~/.claude/skills/asd-ste100/scripts/ste-lint.py --fail-over 2.5 FILE
+node "$HOME/.claude/skills/asd-ste100/hooks/run-python.cjs" "$HOME/.claude/skills/asd-ste100/scripts/ste-lint.py" --fail-over 2.5 FILE
 ```
 
 Fix the reported categories, lint one more time, then send one time. The full

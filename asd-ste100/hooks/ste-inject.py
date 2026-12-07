@@ -29,6 +29,10 @@ def find_lint():
             return path
     return None
 
+RUNNER = os.path.join(os.path.dirname(os.path.realpath(__file__)),
+                      "run-python.cjs")
+LINT = find_lint() or "scripts/ste-lint.py"
+
 CARD = """<asd-ste100-standing-rule>
 ASD-STE100 governs every word the reader sees in this reply, and in any prose
 you write to a file: chat text, commit messages, docs, code comments, PR text,
@@ -53,16 +57,16 @@ LAYER 2 - the shape (a reply to a person, a task, a PR description)
 - No preamble, no recap, no closer. Start with the answer, stop when it is done.
 - Cap an action list at five items. A reference table has no cap.
 - Restate the state each turn: step N of M, what is done, what is next.
-- Give an estimate in minutes, hours, or days. Never "a while".
+- If you give a time estimate, use minutes, hours, or days. Do not add an estimate the reader did not ask for. Never write "a while".
 - Show what now works, in concrete terms. Stay matter-of-fact about an error.
 - Finish one issue. Offer the second one as a separate question.
 - Cut a hedge that carries no fact. Keep a qualifier that bounds a claim.
 
 Lint the draft BEFORE you send it. A Stop hook lints it after, and a block puts
 a second copy of the same answer on the reader's screen:
-  python3 {lint} --fail-over 2.5 FILE
+  node "{runner}" "{lint}" --fail-over 2.5 FILE
 Full rules, both modes, and the four layer conflicts: load the asd-ste100 skill.
-</asd-ste100-standing-rule>""".format(lint=find_lint() or "scripts/ste-lint.py")
+</asd-ste100-standing-rule>""".format(runner=RUNNER, lint=LINT)
 
 
 def key_for(session):
