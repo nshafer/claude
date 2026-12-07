@@ -1,0 +1,34 @@
+{
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": {
+      "version": "1.7.1",
+      "resolved": "ghcr.io/devcontainers/features/node@sha256:8c0de46939b61958041700ee89e3493f3b2e4131a06dc46b4d9423427d06e5f6",
+      "integrity": "sha256:8c0de46939b61958041700ee89e3493f3b2e4131a06dc46b4d9423427d06e5f6"
+    },
+    "ghcr.io/nshafer/devcontainer-features/claude:1": {
+      "version": "1.1.2",
+      "resolved": "ghcr.io/nshafer/devcontainer-features/claude@sha256:fc17a45035f4263787d8ae1b88d959501a82dc4e523c95fe2f539a9db8999aec",
+      "integrity": "sha256:fc17a45035f4263787d8ae1b88d959501a82dc4e523c95fe2f539a9db8999aec"
+    },
+    "ghcr.io/nshafer/devcontainer-features/egress-filter:2": {
+      "version": "2.8.0",
+      "resolved": "ghcr.io/nshafer/devcontainer-features/egress-filter@sha256:dfd5bffa207fb868819ff574057bdf7b1bfb231ab84bcb6fffd1e5c198872298",
+      "integrity": "sha256:dfd5bffa207fb868819ff574057bdf7b1bfb231ab84bcb6fffd1e5c198872298"
+    },
+    "ghcr.io/nshafer/devcontainer-features/git-config:2": {
+      "version": "2.0.0",
+      "resolved": "ghcr.io/nshafer/devcontainer-features/git-config@sha256:89fba602110819c6d848f278f73ceb845eccb0c41f6674daf1e223b4c50c1ade",
+      "integrity": "sha256:89fba602110819c6d848f278f73ceb845eccb0c41f6674daf1e223b4c50c1ade"
+    },
+    "ghcr.io/nshafer/devcontainer-features/persist-homedir:1": {
+      "version": "1.2.0",
+      "resolved": "ghcr.io/nshafer/devcontainer-features/persist-homedir@sha256:32cfad5c20ebb92dd5d356b44971a17b6450bb4b34b294bed43556ba5050bd9e",
+      "integrity": "sha256:32cfad5c20ebb92dd5d356b44971a17b6450bb4b34b294bed43556ba5050bd9e"
+    },
+    "ghcr.io/nshafer/devcontainer-features/sandbox:3": {
+      "version": "3.0.0",
+      "resolved": "ghcr.io/nshafer/devcontainer-features/sandbox@sha256:123bbd72cc72598505c53c8046e4a769c5583692ec00d846c373de4637b19002",
+      "integrity": "sha256:123bbd72cc72598505c53c8046e4a769c5583692ec00d846c373de4637b19002"
+    }
+  }
+}
